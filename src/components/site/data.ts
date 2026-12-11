@@ -72,30 +72,30 @@ export const WHY_POINTS: { title: string; description: string }[] = [
   {
     title: "Clear Recommendations",
     description:
-      "Explain what needs to be done, what can wait, and what the safest practical option is.",
+      "We tell you what needs to be done now, what can wait, and what the safest practical option is.",
   },
   {
     title: "Straightforward Estimates",
-    description: "Provide clear service recommendations and pricing without unnecessary confusion.",
+    description: "You get a clear scope and price before work starts — no confusing line items.",
   },
   {
     title: "Responsive Communication",
     description:
-      "Make it easy for customers to reach the company, ask questions, and understand what happens next.",
+      "Call or send a request and you'll hear back with answers and a clear picture of what happens next.",
   },
   {
-    title: "Respect for the Property",
+    title: "Respect for Your Property",
     description:
-      "Work carefully around homes, roofs, fences, driveways, vehicles, landscaping, and neighboring properties.",
+      "We work carefully around homes, roofs, fences, driveways, vehicles, landscaping, and your neighbors.",
   },
   {
     title: "Thorough Cleanup",
-    description: "Remove the debris included in the agreed scope and leave the work area orderly.",
+    description: "We haul off the debris in the agreed scope and leave the work area orderly.",
   },
   {
-    title: "Local Small-Business Service",
+    title: "Local Small Business",
     description:
-      "Customers work with a locally owned company serving Concord, Kannapolis, and the Charlotte area.",
+      "You deal directly with a locally owned company serving Concord, Kannapolis, and the Charlotte area.",
   },
 ];
 
