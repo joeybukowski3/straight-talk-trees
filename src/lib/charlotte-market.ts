@@ -17,6 +17,9 @@ export type CityMarket = {
 export const CHARLOTTE_HUB_PATH = "/charlotte-tree-service";
 export const CONCORD_PATH = "/concord-tree-service";
 export const KANNAPOLIS_PATH = "/kannapolis-tree-service";
+export const HARRISBURG_PATH = "/harrisburg-tree-service";
+export const HUNTERSVILLE_PATH = "/huntersville-tree-service";
+export const MOORESVILLE_PATH = "/mooresville-tree-service";
 
 export const CHARLOTTE_COMMUNITIES = [
   "Charlotte",
@@ -53,6 +56,33 @@ export const KANNAPOLIS_COMMUNITIES = [
   "Rockwell",
   "Mooresville",
   "Davidson",
+] as const;
+
+export const HARRISBURG_COMMUNITIES = [
+  "Harrisburg",
+  "Concord",
+  "Midland",
+  "Mint Hill",
+  "University City",
+  "Locust",
+] as const;
+
+export const HUNTERSVILLE_COMMUNITIES = [
+  "Huntersville",
+  "Cornelius",
+  "Davidson",
+  "Mooresville",
+  "University City",
+  "Charlotte",
+] as const;
+
+export const MOORESVILLE_COMMUNITIES = [
+  "Mooresville",
+  "Troutman",
+  "Davidson",
+  "Cornelius",
+  "Huntersville",
+  "Mount Ulla",
 ] as const;
 
 export const CITY_MARKETS = {
@@ -103,5 +133,53 @@ export const CITY_MARKETS = {
     workIntro:
       "Kannapolis homes range from older mill-village lots with large, aging trees to newer neighborhoods and rural acreage toward China Grove and Landis. Common needs include dead or leaning trees near houses, limbs over roofs and power drops, storm cleanup, and clearing overgrown lots. Bukowski Tree Company offers free consultations and straightforward pricing based on the actual job.",
     communities: KANNAPOLIS_COMMUNITIES,
+  },
+  harrisburg: {
+    path: HARRISBURG_PATH,
+    place: "Harrisburg",
+    title: "Tree Service in Harrisburg, NC | Bukowski Tree Company",
+    description:
+      "Tree removal, emergency tree service, trimming, stump grinding, storm cleanup, and land clearing in Harrisburg, Concord, Midland, Mint Hill, and nearby Cabarrus County communities.",
+    breadcrumbLabel: "Harrisburg Tree Service",
+    eyebrow: "Harrisburg, NC · Bukowski Tree Company",
+    h1: "Tree Service in Harrisburg, NC",
+    heroIntro:
+      "Locally owned tree removal, trimming, storm cleanup, stump grinding, and 24/7 emergency calls for Harrisburg — plus Concord, Midland, and the Mint Hill and University City edge of Charlotte.",
+    workHeading: "Tree work for Harrisburg-area properties",
+    workIntro:
+      "Harrisburg mixes established neighborhoods with mature hardwoods, newer subdivisions where builder-planted and leftover trees crowd homes, and wooded lots along the Rocky River side of town. Common needs include removing dead or leaning trees near houses, trimming limbs off roofs and fences, storm cleanup, and stump grinding. Bukowski Tree Company offers free consultations and a clear scope before the job starts.",
+    communities: HARRISBURG_COMMUNITIES,
+  },
+  huntersville: {
+    path: HUNTERSVILLE_PATH,
+    place: "Huntersville",
+    title: "Tree Service in Huntersville, NC | Bukowski Tree Company",
+    description:
+      "Tree removal, emergency tree service, trimming, stump grinding, storm cleanup, and land clearing in Huntersville, Cornelius, Davidson, and north Mecklenburg County.",
+    breadcrumbLabel: "Huntersville Tree Service",
+    eyebrow: "Huntersville, NC · Bukowski Tree Company",
+    h1: "Tree Service in Huntersville, NC",
+    heroIntro:
+      "Tree removal, trimming, storm cleanup, stump grinding, and 24/7 emergency calls for Huntersville and the north Mecklenburg towns around Lake Norman — including Cornelius and Davidson.",
+    workHeading: "Tree work for Huntersville and north Mecklenburg properties",
+    workIntro:
+      "Huntersville properties range from wooded lots near Lake Norman to newer neighborhoods where tall pines and mature oaks sit close to homes, decks, and driveways. Common needs include removals in tight spaces, limbs over roofs, storm-damaged trees, and stump grinding after a removal. Bukowski Tree Company reviews access and the trees involved, then recommends a straightforward scope with a free consultation.",
+    communities: HUNTERSVILLE_COMMUNITIES,
+  },
+  mooresville: {
+    path: MOORESVILLE_PATH,
+    place: "Mooresville",
+    title: "Tree Service in Mooresville, NC | Bukowski Tree Company",
+    description:
+      "Tree removal, emergency tree service, trimming, stump grinding, storm cleanup, and land clearing in Mooresville, Troutman, Davidson, and southern Iredell County.",
+    breadcrumbLabel: "Mooresville Tree Service",
+    eyebrow: "Mooresville, NC · Bukowski Tree Company",
+    h1: "Tree Service in Mooresville, NC",
+    heroIntro:
+      "Tree removal, trimming, storm cleanup, stump grinding, and 24/7 emergency calls for Mooresville and southern Iredell County — including Troutman and the Lake Norman area.",
+    workHeading: "Tree work for Mooresville and Lake Norman properties",
+    workIntro:
+      "Mooresville properties include lakefront and wooded lots, older in-town neighborhoods, and larger acreage toward Troutman and Mount Ulla. Common needs include dead or leaning trees near homes, limbs over roofs and docks, storm cleanup, and clearing overgrown lots. Bukowski Tree Company offers free consultations and pricing based on the actual job, access, and travel.",
+    communities: MOORESVILLE_COMMUNITIES,
   },
 } as const satisfies Record<string, CityMarket>;
