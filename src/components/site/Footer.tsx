@@ -26,7 +26,7 @@ export function Footer() {
               </a>
             </p>
             <p className="mt-1 text-sm">
-              Serving Houston &amp; Southeast Texas and Charlotte Metro
+              Serving Concord, Kannapolis, Harrisburg &amp; the Charlotte area, NC
             </p>
           </div>
 
@@ -117,8 +117,36 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <a href="/concord-tree-service" className="hover:text-[color:var(--amber-cta)]">
+                  Concord Tree Service
+                </a>
+              </li>
+              <li>
+                <a href="/kannapolis-tree-service" className="hover:text-[color:var(--amber-cta)]">
+                  Kannapolis Tree Service
+                </a>
+              </li>
+              <li>
+                <a href="/harrisburg-tree-service" className="hover:text-[color:var(--amber-cta)]">
+                  Harrisburg Tree Service
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/huntersville-tree-service"
+                  className="hover:text-[color:var(--amber-cta)]"
+                >
+                  Huntersville Tree Service
+                </a>
+              </li>
+              <li>
+                <a href="/mooresville-tree-service" className="hover:text-[color:var(--amber-cta)]">
+                  Mooresville Tree Service
+                </a>
+              </li>
+              <li>
                 <a href="/charlotte-tree-service" className="hover:text-[color:var(--amber-cta)]">
-                  Charlotte Metro Tree Service
+                  Charlotte Tree Service
                 </a>
               </li>
               <li>

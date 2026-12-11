@@ -39,7 +39,7 @@ describe("fallen tree removal service page", () => {
 
   it("creates canonical metadata, service schema, and matching visible breadcrumb schema", () => {
     const page = SERVICE_PAGES["fallen-tree-removal"];
-    const title = "Fallen Tree Removal in Houston, TX | Bukowski Tree Company";
+    const title = "Fallen Tree Removal in Concord & Kannapolis, NC | Bukowski Tree Company";
     const head = pageHead("/fallen-tree-removal", title, page.description, page.serviceName);
 
     expect(head.links).toContainEqual({
@@ -95,7 +95,7 @@ const NEW_SERVICE_CASES = [
   {
     slug: "commercial-tree-service",
     serviceName: "Commercial Tree Service",
-    title: "Commercial Tree Service in Houston, TX | Bukowski Tree Company",
+    title: "Commercial Tree Service in Concord & Kannapolis, NC | Bukowski Tree Company",
     related: [
       { label: "Tree Removal", href: "/tree-removal" },
       { label: "Fallen Tree Removal", href: "/fallen-tree-removal" },
@@ -107,7 +107,7 @@ const NEW_SERVICE_CASES = [
   {
     slug: "land-clearing",
     serviceName: "Land and Lot Clearing",
-    title: "Land Clearing in Houston, TX | Bukowski Tree Company",
+    title: "Land Clearing in Concord & Kannapolis, NC | Bukowski Tree Company",
     related: [
       { label: "Commercial Tree Service", href: "/commercial-tree-service" },
       { label: "Tree Removal", href: "/tree-removal" },

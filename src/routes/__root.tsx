@@ -6,6 +6,7 @@ import {
   Scripts,
   createRootRouteWithContext,
   useRouter,
+  type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/react";
@@ -76,14 +77,15 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function ErrorComponent({ error, reset }: ErrorComponentProps) {
   const router = useRouter();
+  const errorName = error instanceof Error ? error.name : "UnknownError";
 
   useEffect(() => {
     if (import.meta.env.DEV) {
-      console.error("[app] Root error boundary", { name: error.name });
+      console.error("[app] Root error boundary", { name: errorName });
     }
-  }, [error.name]);
+  }, [errorName]);
 
   function retry() {
     router.invalidate();

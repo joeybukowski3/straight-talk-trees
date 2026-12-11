@@ -25,7 +25,7 @@ export function Services() {
           <div className="lg:sticky lg:top-28">
             <p className="type-eyebrow text-[color:var(--forest)]">Services</p>
             <h2 className="type-h2 mt-2 max-w-[16ch] text-[color:var(--forest)]">
-              Tree Services in Houston & Southeast Texas
+              Tree Services in Concord, Kannapolis & Charlotte
             </h2>
             <p className="type-body mt-4 max-w-md text-[color:var(--foreground)]/85">
               Bukowski Tree Company handles residential and commercial tree work throughout{" "}

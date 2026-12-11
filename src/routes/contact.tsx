@@ -11,7 +11,7 @@ import { trackConversion } from "@/lib/analytics";
 import { pageHead } from "@/lib/service-pages";
 import { SITE } from "@/lib/site-config";
 
-const TITLE = "Contact Bukowski Tree Company | Houston Tree Service";
+const TITLE = "Contact Bukowski Tree Company | Concord & Kannapolis Tree Service";
 const DESCRIPTION =
   "Call Bukowski Tree Company or request a free consultation for tree removal, branch removal, trimming, storm cleanup, and related tree service.";
 const HERO_COPY =
