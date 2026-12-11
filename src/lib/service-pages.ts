@@ -16,9 +16,9 @@ export const SERVICE_PAGES = {
   "tree-removal": {
     slug: "tree-removal",
     serviceName: "Tree Removal",
-    title: "Tree Removal in Houston and Southeast Texas",
+    title: "Tree Removal in Concord, Kannapolis, and the Charlotte area",
     description:
-      "Professional tree removal for standing dead, damaged, unwanted, or potentially hazardous trees in Houston and Southeast Texas.",
+      "Professional tree removal for standing dead, damaged, unwanted, or potentially hazardous trees in Concord, Kannapolis, and the Charlotte area.",
     intro:
       "Planned tree removal can be appropriate when a standing tree is badly damaged, unwanted, interferes with safe property use, or cannot reasonably remain where it is. Bukowski Tree Company reviews the visible concern, access, nearby structures, and the requested cleanup scope before recommendations and pricing are finalized. If the tree has already come down, review fallen tree removal instead.",
     situations: [
@@ -50,9 +50,9 @@ export const SERVICE_PAGES = {
   "emergency-tree-service": {
     slug: "emergency-tree-service",
     serviceName: "Emergency Tree Service",
-    title: "Emergency Tree Service in Houston and Southeast Texas",
+    title: "Emergency Tree Service in Concord, Kannapolis, and the Charlotte area",
     description:
-      "Emergency tree service for fallen trees, hanging limbs, blocked access, and urgent storm damage in Houston and Southeast Texas.",
+      "Emergency tree service for fallen trees, hanging limbs, blocked access, and urgent storm damage in Concord, Kannapolis, and the Charlotte area.",
     intro:
       "Storms and sudden tree failures can leave hanging limbs, blocked driveways, damaged trees, and other conditions that need prompt attention. For urgent or dangerous conditions, call Bukowski Tree Company directly rather than relying only on the online form.",
     situations: [
@@ -83,9 +83,9 @@ export const SERVICE_PAGES = {
   "fallen-tree-removal": {
     slug: "fallen-tree-removal",
     serviceName: "Fallen Tree Removal",
-    title: "Fallen Tree Removal in Houston and Southeast Texas",
+    title: "Fallen Tree Removal in Concord, Kannapolis, and the Charlotte area",
     description:
-      "Fallen tree removal for trees already down across yards, driveways, fences, structures, and access areas in Houston and Southeast Texas.",
+      "Fallen tree removal for trees already down across yards, driveways, fences, structures, and access areas in Concord, Kannapolis, and the Charlotte area.",
     intro:
       "When a tree or major section has already fallen, the immediate concerns may include blocked access, contact with a structure, and heavy material resting across the property. Bukowski Tree Company reviews the visible condition, access, nearby structures, and the requested cleanup scope before recommendations and pricing are finalized. For an urgent or actively dangerous condition, call directly.",
     situations: [
@@ -116,7 +116,7 @@ export const SERVICE_PAGES = {
   "dangerous-branch-removal": {
     slug: "dangerous-branch-removal",
     serviceName: "Dangerous Branch Removal",
-    title: "Dangerous Branch Removal in Houston and Southeast Texas",
+    title: "Dangerous Branch Removal in Concord, Kannapolis, and the Charlotte area",
     description:
       "Removal of broken, hanging, storm-damaged, and overhanging tree limbs near homes, driveways, fences, and access areas.",
     intro:
@@ -149,9 +149,9 @@ export const SERVICE_PAGES = {
   "tree-trimming": {
     slug: "tree-trimming",
     serviceName: "Tree Trimming and Pruning",
-    title: "Tree Trimming in Houston and Southeast Texas",
+    title: "Tree Trimming in Concord, Kannapolis, and the Charlotte area",
     description:
-      "Tree trimming and pruning for clearance, overgrowth, damaged limbs, and property-management needs in Houston and Southeast Texas.",
+      "Tree trimming and pruning for clearance, overgrowth, damaged limbs, and property-management needs in Concord, Kannapolis, and the Charlotte area.",
     intro:
       "Tree trimming can address unwanted growth, improve clearance around structures and access areas, and remove selected damaged or problematic limbs. The appropriate scope depends on the tree, the reason for trimming, surrounding property features, and safe access to the work area.",
     situations: [
@@ -181,7 +181,7 @@ export const SERVICE_PAGES = {
   "storm-cleanup": {
     slug: "storm-cleanup",
     serviceName: "Storm Cleanup",
-    title: "Storm-Damage Tree Cleanup in Houston and Southeast Texas",
+    title: "Storm-Damage Tree Cleanup in Concord, Kannapolis, and the Charlotte area",
     description:
       "Tree and branch cleanup after storms, including damaged trees, broken limbs, brush, and debris within the agreed service scope.",
     intro:
@@ -215,7 +215,7 @@ export const SERVICE_PAGES = {
   "stump-grinding": {
     slug: "stump-grinding",
     serviceName: "Stump Grinding",
-    title: "Stump Grinding in Houston and Southeast Texas",
+    title: "Stump Grinding in Concord, Kannapolis, and the Charlotte area",
     description:
       "Stump grinding for remaining tree stumps that interfere with property use, appearance, mowing, access, or future plans.",
     intro:
@@ -246,9 +246,9 @@ export const SERVICE_PAGES = {
   "commercial-tree-service": {
     slug: "commercial-tree-service",
     serviceName: "Commercial Tree Service",
-    title: "Commercial Tree Service in Houston and Southeast Texas",
+    title: "Commercial Tree Service in Concord, Kannapolis, and the Charlotte area",
     description:
-      "Commercial tree removal, trimming, storm cleanup, clearing, and related tree service for businesses and managed properties in Houston and Southeast Texas.",
+      "Commercial tree removal, trimming, storm cleanup, clearing, and related tree service for businesses and managed properties in Concord, Kannapolis, and the Charlotte area.",
     intro:
       "Bukowski Tree Company can discuss tree work for businesses, commercial properties, property managers, landlords, apartment or multi-unit properties, and HOA or community properties. The appropriate scope depends on the tree concern, property access, surrounding structures, urgency, and an onsite evaluation when needed.",
     situations: [
@@ -280,9 +280,9 @@ export const SERVICE_PAGES = {
   "land-clearing": {
     slug: "land-clearing",
     serviceName: "Land and Lot Clearing",
-    title: "Land and Lot Clearing in Houston and Southeast Texas",
+    title: "Land and Lot Clearing in Concord, Kannapolis, and the Charlotte area",
     description:
-      "Tree, brush, and vegetation clearing for property cleanup, access, land management, and preparation for future use in Houston and Southeast Texas.",
+      "Tree, brush, and vegetation clearing for property cleanup, access, land management, and preparation for future use in Concord, Kannapolis, and the Charlotte area.",
     intro:
       "Bukowski Tree Company handles tree, brush, and vegetation clearing associated with property cleanup, access, land management, or preparation for future use. Each lot or clearing request is reviewed for the requested area, existing vegetation, access, nearby property features, and the cleanup included in the proposed scope.",
     situations: [

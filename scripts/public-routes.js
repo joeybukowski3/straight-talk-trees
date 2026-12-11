@@ -14,6 +14,8 @@ export const PUBLIC_ROUTES = [
   "/commercial-tree-service",
   "/land-clearing",
   "/service-areas",
+  "/concord-tree-service",
+  "/kannapolis-tree-service",
   "/charlotte-tree-service",
   "/contact",
   "/privacy",

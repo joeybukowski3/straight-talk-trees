@@ -10,9 +10,9 @@ import { trackConversion } from "@/lib/analytics";
 import { pageHead } from "@/lib/service-pages";
 import { SITE } from "@/lib/site-config";
 
-const TITLE = "About Bukowski Tree Company | Houston Tree Service";
+const TITLE = "About Bukowski Tree Company | Concord & Kannapolis Tree Service";
 const DESCRIPTION =
-  "Learn about Bukowski Tree Company, owner Jake Bukowski, and the straightforward tree-service approach used for Houston and Southeast Texas properties.";
+  "Learn about Bukowski Tree Company, owner Jake Bukowski, and the straightforward tree-service approach used for Concord, Kannapolis, and the Charlotte area properties.";
 const BREADCRUMBS = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
@@ -101,8 +101,8 @@ function AboutPage() {
                 Service area
               </h2>
               <p className="mt-3 leading-7 text-[color:var(--foreground)]/80">
-                Service is focused on Houston and Southeast Texas, subject to property-specific
-                availability.
+                Service is focused on Concord, Kannapolis, and the Charlotte area, subject to
+                property-specific availability.
               </p>
               <a
                 href="/service-areas"

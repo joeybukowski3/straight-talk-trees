@@ -9,97 +9,29 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as IndexRouteImport } from './routes/index'
-import { Route as AboutRouteImport } from './routes/about'
-import { Route as CharlotteTreeServiceRouteImport } from './routes/charlotte-tree-service'
-import { Route as CommercialTreeServiceRouteImport } from './routes/commercial-tree-service'
-import { Route as ContactRouteImport } from './routes/contact'
-import { Route as DangerousBranchRemovalRouteImport } from './routes/dangerous-branch-removal'
-import { Route as EmergencyTreeServiceRouteImport } from './routes/emergency-tree-service'
-import { Route as FallenTreeRemovalRouteImport } from './routes/fallen-tree-removal'
-import { Route as LandClearingRouteImport } from './routes/land-clearing'
-import { Route as PrivacyRouteImport } from './routes/privacy'
-import { Route as ServiceAreasRouteImport } from './routes/service-areas'
-import { Route as ServicesRouteImport } from './routes/services'
-import { Route as StormCleanupRouteImport } from './routes/storm-cleanup'
-import { Route as StumpGrindingRouteImport } from './routes/stump-grinding'
-import { Route as TermsRouteImport } from './routes/terms'
-import { Route as TreeRemovalRouteImport } from './routes/tree-removal'
 import { Route as TreeTrimmingRouteImport } from './routes/tree-trimming'
+import { Route as TreeRemovalRouteImport } from './routes/tree-removal'
+import { Route as TermsRouteImport } from './routes/terms'
+import { Route as StumpGrindingRouteImport } from './routes/stump-grinding'
+import { Route as StormCleanupRouteImport } from './routes/storm-cleanup'
+import { Route as ServicesRouteImport } from './routes/services'
+import { Route as ServiceAreasRouteImport } from './routes/service-areas'
+import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as LandClearingRouteImport } from './routes/land-clearing'
+import { Route as KannapolisTreeServiceRouteImport } from './routes/kannapolis-tree-service'
+import { Route as FallenTreeRemovalRouteImport } from './routes/fallen-tree-removal'
+import { Route as EmergencyTreeServiceRouteImport } from './routes/emergency-tree-service'
+import { Route as DangerousBranchRemovalRouteImport } from './routes/dangerous-branch-removal'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as ConcordTreeServiceRouteImport } from './routes/concord-tree-service'
+import { Route as CommercialTreeServiceRouteImport } from './routes/commercial-tree-service'
+import { Route as CharlotteTreeServiceRouteImport } from './routes/charlotte-tree-service'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as IndexRouteImport } from './routes/index'
 
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AboutRoute = AboutRouteImport.update({
-  id: '/about',
-  path: '/about',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CharlotteTreeServiceRoute = CharlotteTreeServiceRouteImport.update({
-  id: '/charlotte-tree-service',
-  path: '/charlotte-tree-service',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CommercialTreeServiceRoute = CommercialTreeServiceRouteImport.update({
-  id: '/commercial-tree-service',
-  path: '/commercial-tree-service',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ContactRoute = ContactRouteImport.update({
-  id: '/contact',
-  path: '/contact',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DangerousBranchRemovalRoute = DangerousBranchRemovalRouteImport.update({
-  id: '/dangerous-branch-removal',
-  path: '/dangerous-branch-removal',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const EmergencyTreeServiceRoute = EmergencyTreeServiceRouteImport.update({
-  id: '/emergency-tree-service',
-  path: '/emergency-tree-service',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const FallenTreeRemovalRoute = FallenTreeRemovalRouteImport.update({
-  id: '/fallen-tree-removal',
-  path: '/fallen-tree-removal',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LandClearingRoute = LandClearingRouteImport.update({
-  id: '/land-clearing',
-  path: '/land-clearing',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PrivacyRoute = PrivacyRouteImport.update({
-  id: '/privacy',
-  path: '/privacy',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ServiceAreasRoute = ServiceAreasRouteImport.update({
-  id: '/service-areas',
-  path: '/service-areas',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ServicesRoute = ServicesRouteImport.update({
-  id: '/services',
-  path: '/services',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const StormCleanupRoute = StormCleanupRouteImport.update({
-  id: '/storm-cleanup',
-  path: '/storm-cleanup',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const StumpGrindingRoute = StumpGrindingRouteImport.update({
-  id: '/stump-grinding',
-  path: '/stump-grinding',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const TermsRoute = TermsRouteImport.update({
-  id: '/terms',
-  path: '/terms',
+const TreeTrimmingRoute = TreeTrimmingRouteImport.update({
+  id: '/tree-trimming',
+  path: '/tree-trimming',
   getParentRoute: () => rootRouteImport,
 } as any)
 const TreeRemovalRoute = TreeRemovalRouteImport.update({
@@ -107,9 +39,89 @@ const TreeRemovalRoute = TreeRemovalRouteImport.update({
   path: '/tree-removal',
   getParentRoute: () => rootRouteImport,
 } as any)
-const TreeTrimmingRoute = TreeTrimmingRouteImport.update({
-  id: '/tree-trimming',
-  path: '/tree-trimming',
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StumpGrindingRoute = StumpGrindingRouteImport.update({
+  id: '/stump-grinding',
+  path: '/stump-grinding',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StormCleanupRoute = StormCleanupRouteImport.update({
+  id: '/storm-cleanup',
+  path: '/storm-cleanup',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesRoute = ServicesRouteImport.update({
+  id: '/services',
+  path: '/services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServiceAreasRoute = ServiceAreasRouteImport.update({
+  id: '/service-areas',
+  path: '/service-areas',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LandClearingRoute = LandClearingRouteImport.update({
+  id: '/land-clearing',
+  path: '/land-clearing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KannapolisTreeServiceRoute = KannapolisTreeServiceRouteImport.update({
+  id: '/kannapolis-tree-service',
+  path: '/kannapolis-tree-service',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FallenTreeRemovalRoute = FallenTreeRemovalRouteImport.update({
+  id: '/fallen-tree-removal',
+  path: '/fallen-tree-removal',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EmergencyTreeServiceRoute = EmergencyTreeServiceRouteImport.update({
+  id: '/emergency-tree-service',
+  path: '/emergency-tree-service',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DangerousBranchRemovalRoute = DangerousBranchRemovalRouteImport.update({
+  id: '/dangerous-branch-removal',
+  path: '/dangerous-branch-removal',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ConcordTreeServiceRoute = ConcordTreeServiceRouteImport.update({
+  id: '/concord-tree-service',
+  path: '/concord-tree-service',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CommercialTreeServiceRoute = CommercialTreeServiceRouteImport.update({
+  id: '/commercial-tree-service',
+  path: '/commercial-tree-service',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CharlotteTreeServiceRoute = CharlotteTreeServiceRouteImport.update({
+  id: '/charlotte-tree-service',
+  path: '/charlotte-tree-service',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -118,10 +130,12 @@ export interface FileRoutesByFullPath {
   '/about': typeof AboutRoute
   '/charlotte-tree-service': typeof CharlotteTreeServiceRoute
   '/commercial-tree-service': typeof CommercialTreeServiceRoute
+  '/concord-tree-service': typeof ConcordTreeServiceRoute
   '/contact': typeof ContactRoute
   '/dangerous-branch-removal': typeof DangerousBranchRemovalRoute
   '/emergency-tree-service': typeof EmergencyTreeServiceRoute
   '/fallen-tree-removal': typeof FallenTreeRemovalRoute
+  '/kannapolis-tree-service': typeof KannapolisTreeServiceRoute
   '/land-clearing': typeof LandClearingRoute
   '/privacy': typeof PrivacyRoute
   '/service-areas': typeof ServiceAreasRoute
@@ -137,10 +151,12 @@ export interface FileRoutesByTo {
   '/about': typeof AboutRoute
   '/charlotte-tree-service': typeof CharlotteTreeServiceRoute
   '/commercial-tree-service': typeof CommercialTreeServiceRoute
+  '/concord-tree-service': typeof ConcordTreeServiceRoute
   '/contact': typeof ContactRoute
   '/dangerous-branch-removal': typeof DangerousBranchRemovalRoute
   '/emergency-tree-service': typeof EmergencyTreeServiceRoute
   '/fallen-tree-removal': typeof FallenTreeRemovalRoute
+  '/kannapolis-tree-service': typeof KannapolisTreeServiceRoute
   '/land-clearing': typeof LandClearingRoute
   '/privacy': typeof PrivacyRoute
   '/service-areas': typeof ServiceAreasRoute
@@ -157,10 +173,12 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/charlotte-tree-service': typeof CharlotteTreeServiceRoute
   '/commercial-tree-service': typeof CommercialTreeServiceRoute
+  '/concord-tree-service': typeof ConcordTreeServiceRoute
   '/contact': typeof ContactRoute
   '/dangerous-branch-removal': typeof DangerousBranchRemovalRoute
   '/emergency-tree-service': typeof EmergencyTreeServiceRoute
   '/fallen-tree-removal': typeof FallenTreeRemovalRoute
+  '/kannapolis-tree-service': typeof KannapolisTreeServiceRoute
   '/land-clearing': typeof LandClearingRoute
   '/privacy': typeof PrivacyRoute
   '/service-areas': typeof ServiceAreasRoute
@@ -178,10 +196,12 @@ export interface FileRouteTypes {
     | '/about'
     | '/charlotte-tree-service'
     | '/commercial-tree-service'
+    | '/concord-tree-service'
     | '/contact'
     | '/dangerous-branch-removal'
     | '/emergency-tree-service'
     | '/fallen-tree-removal'
+    | '/kannapolis-tree-service'
     | '/land-clearing'
     | '/privacy'
     | '/service-areas'
@@ -197,10 +217,12 @@ export interface FileRouteTypes {
     | '/about'
     | '/charlotte-tree-service'
     | '/commercial-tree-service'
+    | '/concord-tree-service'
     | '/contact'
     | '/dangerous-branch-removal'
     | '/emergency-tree-service'
     | '/fallen-tree-removal'
+    | '/kannapolis-tree-service'
     | '/land-clearing'
     | '/privacy'
     | '/service-areas'
@@ -216,10 +238,12 @@ export interface FileRouteTypes {
     | '/about'
     | '/charlotte-tree-service'
     | '/commercial-tree-service'
+    | '/concord-tree-service'
     | '/contact'
     | '/dangerous-branch-removal'
     | '/emergency-tree-service'
     | '/fallen-tree-removal'
+    | '/kannapolis-tree-service'
     | '/land-clearing'
     | '/privacy'
     | '/service-areas'
@@ -236,10 +260,12 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   CharlotteTreeServiceRoute: typeof CharlotteTreeServiceRoute
   CommercialTreeServiceRoute: typeof CommercialTreeServiceRoute
+  ConcordTreeServiceRoute: typeof ConcordTreeServiceRoute
   ContactRoute: typeof ContactRoute
   DangerousBranchRemovalRoute: typeof DangerousBranchRemovalRoute
   EmergencyTreeServiceRoute: typeof EmergencyTreeServiceRoute
   FallenTreeRemovalRoute: typeof FallenTreeRemovalRoute
+  KannapolisTreeServiceRoute: typeof KannapolisTreeServiceRoute
   LandClearingRoute: typeof LandClearingRoute
   PrivacyRoute: typeof PrivacyRoute
   ServiceAreasRoute: typeof ServiceAreasRoute
@@ -253,109 +279,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/about': {
-      id: '/about'
-      path: '/about'
-      fullPath: '/about'
-      preLoaderRoute: typeof AboutRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/charlotte-tree-service': {
-      id: '/charlotte-tree-service'
-      path: '/charlotte-tree-service'
-      fullPath: '/charlotte-tree-service'
-      preLoaderRoute: typeof CharlotteTreeServiceRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/commercial-tree-service': {
-      id: '/commercial-tree-service'
-      path: '/commercial-tree-service'
-      fullPath: '/commercial-tree-service'
-      preLoaderRoute: typeof CommercialTreeServiceRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/contact': {
-      id: '/contact'
-      path: '/contact'
-      fullPath: '/contact'
-      preLoaderRoute: typeof ContactRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/dangerous-branch-removal': {
-      id: '/dangerous-branch-removal'
-      path: '/dangerous-branch-removal'
-      fullPath: '/dangerous-branch-removal'
-      preLoaderRoute: typeof DangerousBranchRemovalRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/emergency-tree-service': {
-      id: '/emergency-tree-service'
-      path: '/emergency-tree-service'
-      fullPath: '/emergency-tree-service'
-      preLoaderRoute: typeof EmergencyTreeServiceRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/fallen-tree-removal': {
-      id: '/fallen-tree-removal'
-      path: '/fallen-tree-removal'
-      fullPath: '/fallen-tree-removal'
-      preLoaderRoute: typeof FallenTreeRemovalRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/land-clearing': {
-      id: '/land-clearing'
-      path: '/land-clearing'
-      fullPath: '/land-clearing'
-      preLoaderRoute: typeof LandClearingRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/privacy': {
-      id: '/privacy'
-      path: '/privacy'
-      fullPath: '/privacy'
-      preLoaderRoute: typeof PrivacyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/service-areas': {
-      id: '/service-areas'
-      path: '/service-areas'
-      fullPath: '/service-areas'
-      preLoaderRoute: typeof ServiceAreasRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services': {
-      id: '/services'
-      path: '/services'
-      fullPath: '/services'
-      preLoaderRoute: typeof ServicesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/storm-cleanup': {
-      id: '/storm-cleanup'
-      path: '/storm-cleanup'
-      fullPath: '/storm-cleanup'
-      preLoaderRoute: typeof StormCleanupRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/stump-grinding': {
-      id: '/stump-grinding'
-      path: '/stump-grinding'
-      fullPath: '/stump-grinding'
-      preLoaderRoute: typeof StumpGrindingRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/terms': {
-      id: '/terms'
-      path: '/terms'
-      fullPath: '/terms'
-      preLoaderRoute: typeof TermsRouteImport
+    '/tree-trimming': {
+      id: '/tree-trimming'
+      path: '/tree-trimming'
+      fullPath: '/tree-trimming'
+      preLoaderRoute: typeof TreeTrimmingRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/tree-removal': {
@@ -365,11 +293,123 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TreeRemovalRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/tree-trimming': {
-      id: '/tree-trimming'
-      path: '/tree-trimming'
-      fullPath: '/tree-trimming'
-      preLoaderRoute: typeof TreeTrimmingRouteImport
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/stump-grinding': {
+      id: '/stump-grinding'
+      path: '/stump-grinding'
+      fullPath: '/stump-grinding'
+      preLoaderRoute: typeof StumpGrindingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/storm-cleanup': {
+      id: '/storm-cleanup'
+      path: '/storm-cleanup'
+      fullPath: '/storm-cleanup'
+      preLoaderRoute: typeof StormCleanupRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services': {
+      id: '/services'
+      path: '/services'
+      fullPath: '/services'
+      preLoaderRoute: typeof ServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/service-areas': {
+      id: '/service-areas'
+      path: '/service-areas'
+      fullPath: '/service-areas'
+      preLoaderRoute: typeof ServiceAreasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/land-clearing': {
+      id: '/land-clearing'
+      path: '/land-clearing'
+      fullPath: '/land-clearing'
+      preLoaderRoute: typeof LandClearingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kannapolis-tree-service': {
+      id: '/kannapolis-tree-service'
+      path: '/kannapolis-tree-service'
+      fullPath: '/kannapolis-tree-service'
+      preLoaderRoute: typeof KannapolisTreeServiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fallen-tree-removal': {
+      id: '/fallen-tree-removal'
+      path: '/fallen-tree-removal'
+      fullPath: '/fallen-tree-removal'
+      preLoaderRoute: typeof FallenTreeRemovalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/emergency-tree-service': {
+      id: '/emergency-tree-service'
+      path: '/emergency-tree-service'
+      fullPath: '/emergency-tree-service'
+      preLoaderRoute: typeof EmergencyTreeServiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dangerous-branch-removal': {
+      id: '/dangerous-branch-removal'
+      path: '/dangerous-branch-removal'
+      fullPath: '/dangerous-branch-removal'
+      preLoaderRoute: typeof DangerousBranchRemovalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/concord-tree-service': {
+      id: '/concord-tree-service'
+      path: '/concord-tree-service'
+      fullPath: '/concord-tree-service'
+      preLoaderRoute: typeof ConcordTreeServiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/commercial-tree-service': {
+      id: '/commercial-tree-service'
+      path: '/commercial-tree-service'
+      fullPath: '/commercial-tree-service'
+      preLoaderRoute: typeof CommercialTreeServiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/charlotte-tree-service': {
+      id: '/charlotte-tree-service'
+      path: '/charlotte-tree-service'
+      fullPath: '/charlotte-tree-service'
+      preLoaderRoute: typeof CharlotteTreeServiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -380,10 +420,12 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   CharlotteTreeServiceRoute: CharlotteTreeServiceRoute,
   CommercialTreeServiceRoute: CommercialTreeServiceRoute,
+  ConcordTreeServiceRoute: ConcordTreeServiceRoute,
   ContactRoute: ContactRoute,
   DangerousBranchRemovalRoute: DangerousBranchRemovalRoute,
   EmergencyTreeServiceRoute: EmergencyTreeServiceRoute,
   FallenTreeRemovalRoute: FallenTreeRemovalRoute,
+  KannapolisTreeServiceRoute: KannapolisTreeServiceRoute,
   LandClearingRoute: LandClearingRoute,
   PrivacyRoute: PrivacyRoute,
   ServiceAreasRoute: ServiceAreasRoute,

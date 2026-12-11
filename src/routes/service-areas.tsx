@@ -18,7 +18,7 @@ import {
   SERVICE_AREA_ZIPS,
   ZIP_GROUPS,
 } from "@/lib/service-areas";
-import { CHARLOTTE_COMMUNITIES, CHARLOTTE_HUB_PATH } from "@/lib/charlotte-market";
+import { CITY_MARKETS } from "@/lib/charlotte-market";
 import { SITE } from "@/lib/site-config";
 const BREADCRUMBS = [
   { label: "Home", href: "/" },
@@ -143,18 +143,18 @@ function ServiceAreasPage() {
               Service areas
             </p>
             <h1 className="mt-2 max-w-4xl font-display text-4xl font-semibold tracking-tight sm:text-5xl">
-              Tree Service Areas Around Houston &amp; Southeast Texas
+              Tree Service Areas Around Concord, Kannapolis &amp; Charlotte
             </h1>
             <p className="mt-4 max-w-3xl text-base leading-7 text-[color:var(--forest-foreground)]/85 sm:text-lg">
-              Our core service area is centered on South Houston and southeast Houston, with an
-              extended reach of roughly 100 miles for worthwhile projects across the broader Houston
-              and Southeast Texas region. Charlotte Metro coverage is listed separately below.
+              Our core service area is Concord, Kannapolis, and nearby Cabarrus and Rowan County
+              communities, with an extended reach of roughly 40 miles into Charlotte, Lake Norman,
+              Union County, and Salisbury.
             </p>
             <a
               href="#charlotte-metro"
               className="mt-5 inline-flex min-h-11 items-center text-sm font-semibold text-[color:var(--amber-cta)] underline decoration-current underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
             >
-              Jump to Charlotte Metro
+              Jump to city pages
             </a>
           </div>
         </section>
@@ -165,9 +165,9 @@ function ServiceAreasPage() {
               Core Service Area
             </h2>
             <p className="mt-2 max-w-3xl text-sm leading-6 text-[color:var(--foreground)]/70">
-              These Houston and southeast Houston communities are closest to our South Houston and
-              University of Houston-area base. They are generally the most convenient for routine
-              scheduling, subject to the job, access, urgency, and current availability.
+              These Concord and Kannapolis-area communities are closest to our home base. They are
+              generally the most convenient for routine scheduling, subject to the job, access,
+              urgency, and current availability.
             </p>
             <ul className="mt-5 grid grid-cols-2 gap-x-5 gap-y-2 text-sm sm:grid-cols-3 lg:grid-cols-5">
               {LOCAL_FOCUS_NAMES.map((name) => (
@@ -189,10 +189,10 @@ function ServiceAreasPage() {
                 Extended Service Area
               </h2>
               <p className="mt-3 max-w-3xl leading-7 text-[color:var(--foreground)]/80">
-                For worthwhile tree-service and clearing projects, Bukowski Tree Company can travel
-                roughly 100 miles from South Houston into the broader Houston and Southeast Texas
-                region. Extended-area availability depends on job scope, travel, scheduling,
-                property access, and urgency.
+                Bukowski Tree Company also travels roughly 40 miles from Concord and Kannapolis into
+                Charlotte, Huntersville, Mooresville, Mint Hill, Matthews, Monroe, Salisbury, and
+                nearby communities. Extended-area availability depends on job scope, travel,
+                scheduling, property access, and urgency.
               </p>
             </div>
             <div className="rounded-md border border-[color:var(--border)] bg-white p-5">
@@ -219,33 +219,26 @@ function ServiceAreasPage() {
         >
           <div className="mx-auto max-w-[1200px] px-4 py-8 sm:py-10">
             <p className="text-sm font-semibold uppercase tracking-[0.12em] text-[color:var(--forest)]">
-              Second market
+              City pages
             </p>
             <h2 className="mt-2 font-display text-2xl font-semibold text-[color:var(--forest)] sm:text-3xl">
-              Charlotte Metro
+              Concord, Kannapolis &amp; Charlotte
             </h2>
             <p className="mt-3 max-w-3xl leading-7 text-[color:var(--foreground)]/80">
-              Bukowski Tree Company also takes tree-service work in Charlotte Metro, including
-              removal, emergency calls, trimming, storm cleanup, and land clearing. Availability
-              depends on the job, property access, travel, and current scheduling.
+              Removal, emergency calls, trimming, storm cleanup, stump grinding, and land clearing
+              across Cabarrus, Rowan, and Mecklenburg counties. Availability depends on the job,
+              property access, travel, and current scheduling.
             </p>
-            <ul className="mt-5 grid grid-cols-2 gap-x-5 gap-y-2 text-sm sm:grid-cols-3 lg:grid-cols-4">
-              {CHARLOTTE_COMMUNITIES.map((name) => (
-                <li
-                  key={name}
-                  className="border-l-2 border-[color:var(--amber-cta)] pl-2 font-medium"
-                >
-                  {name}
-                </li>
-              ))}
-            </ul>
             <div className="mt-6 flex flex-wrap gap-3">
-              <a
-                href={CHARLOTTE_HUB_PATH}
-                className="inline-flex min-h-11 items-center rounded-md bg-[color:var(--forest)] px-4 py-2 text-sm font-semibold text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--forest)] focus-visible:ring-offset-2"
-              >
-                Charlotte Metro tree service
-              </a>
+              {Object.values(CITY_MARKETS).map((market) => (
+                <a
+                  key={market.path}
+                  href={market.path}
+                  className="inline-flex min-h-11 items-center rounded-md bg-[color:var(--forest)] px-4 py-2 text-sm font-semibold text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--forest)] focus-visible:ring-offset-2"
+                >
+                  {market.breadcrumbLabel}
+                </a>
+              ))}
               <a
                 href={SITE.phoneHref}
                 onClick={() => trackConversion("phone_service_area_page_click")}

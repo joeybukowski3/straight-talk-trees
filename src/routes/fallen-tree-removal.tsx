@@ -3,7 +3,7 @@ import { ServicePage } from "@/components/site/ServicePage";
 import { pageHead, SERVICE_PAGES } from "@/lib/service-pages";
 
 const PAGE = SERVICE_PAGES["fallen-tree-removal"];
-const TITLE = "Fallen Tree Removal in Houston, TX | Bukowski Tree Company";
+const TITLE = "Fallen Tree Removal in Concord & Kannapolis, NC | Bukowski Tree Company";
 
 export const Route = createFileRoute("/fallen-tree-removal")({
   head: () => pageHead("/fallen-tree-removal", TITLE, PAGE.description, PAGE.serviceName),

@@ -1,8 +1,6 @@
 import { Phone } from "lucide-react";
 import { ContactForm } from "./ContactForm";
-import { NowOpenBadge } from "./NowOpenBadge";
-import { TREE_MARK_PATH } from "./TreeMark";
-import { CHARLOTTE_HUB_PATH } from "@/lib/charlotte-market";
+import { CharlotteHeroBackdrop } from "./CharlotteHeroBackdrop";
 import { SITE, TRUST_CLAIMS } from "@/lib/site-config";
 import { trackConversion } from "@/lib/analytics";
 
@@ -20,51 +18,22 @@ export function Hero() {
       id="top"
       className="relative overflow-hidden border-b border-[color:var(--forest-deep)] bg-[color:var(--forest-deep)] text-[color:var(--forest-foreground)]"
     >
-      {/* Subtle repeating tree motif — low-opacity texture only */}
-      <div className="pointer-events-none absolute inset-0 opacity-[0.08]" aria-hidden="true">
-        <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <pattern id="hero-tree-pattern" width="44" height="44" patternUnits="userSpaceOnUse">
-              <g transform="translate(6 6)">
-                <path d={TREE_MARK_PATH} fill="currentColor" />
-              </g>
-            </pattern>
-          </defs>
-          <rect width="100%" height="100%" fill="url(#hero-tree-pattern)" />
-        </svg>
-      </div>
-
-      {/* Subtle tonal separation on desktop only — no wallpaper, gradients, or decorative icons */}
-      <div
-        className="pointer-events-none absolute inset-y-0 left-0 hidden w-[56%] bg-[color:var(--forest)]/40 lg:block"
-        aria-hidden="true"
-      />
+      <CharlotteHeroBackdrop />
 
       <div className="hero-shell relative py-8 sm:py-10 lg:py-12">
         <div className="grid items-start gap-7 sm:gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(17.5rem,22.5rem)] lg:gap-12 xl:grid-cols-[minmax(0,1fr)_minmax(18rem,24rem)] xl:gap-16">
           <div className="flex min-w-0 flex-col lg:pt-1">
             <p className="type-eyebrow text-[color:var(--amber-cta)]">
-              Bukowski Tree Company · Local tree service
+              Bukowski Tree Company · Concord &amp; Kannapolis, NC
             </p>
 
-            <h1 className="type-h1 mt-3 max-w-[16ch] text-[color:var(--forest-foreground)] sm:mt-4">
-              The Straightforward Tree Service Company
+            <h1 className="type-h1 mt-3 max-w-[20ch] text-[color:var(--forest-foreground)] sm:mt-4">
+              Straightforward Tree Service in Concord, Kannapolis &amp; Charlotte
             </h1>
 
             <p className="type-body-lg mt-4 max-w-xl text-[color:var(--forest-foreground)]/90 sm:mt-5">
               Tree removal, storm cleanup, dangerous limb removal, trimming, and emergency tree
-              service throughout South Houston and Southeast Texas.
-            </p>
-
-            <p className="mt-4 inline-flex max-w-xl flex-wrap items-center gap-x-2 gap-y-1.5 rounded-md border border-[color:var(--amber-cta)]/40 bg-[color:var(--amber-cta)]/12 px-3 py-2 text-sm leading-snug text-[color:var(--forest-foreground)]/90">
-              New Branch <NowOpenBadge /> serving{" "}
-              <a
-                href={CHARLOTTE_HUB_PATH}
-                className="font-semibold text-[color:var(--amber-cta)] underline decoration-[color:var(--amber-cta)] underline-offset-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--amber-cta)]"
-              >
-                Charlotte, NC
-              </a>{" "}
-              and surrounding areas!
+              service throughout Concord, Kannapolis, Harrisburg, and the Charlotte area.
             </p>
 
             <p className="type-meta mt-3 max-w-xl text-[color:var(--forest-foreground)]/70 sm:mt-4">
