@@ -127,6 +127,24 @@ export function Footer() {
                 </a>
               </li>
               <li>
+                <a href="/harrisburg-tree-service" className="hover:text-[color:var(--amber-cta)]">
+                  Harrisburg Tree Service
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/huntersville-tree-service"
+                  className="hover:text-[color:var(--amber-cta)]"
+                >
+                  Huntersville Tree Service
+                </a>
+              </li>
+              <li>
+                <a href="/mooresville-tree-service" className="hover:text-[color:var(--amber-cta)]">
+                  Mooresville Tree Service
+                </a>
+              </li>
+              <li>
                 <a href="/charlotte-tree-service" className="hover:text-[color:var(--amber-cta)]">
                   Charlotte Tree Service
                 </a>
