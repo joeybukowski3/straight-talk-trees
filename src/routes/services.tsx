@@ -10,8 +10,7 @@ import { trackConversion } from "@/lib/analytics";
 import { pageHead } from "@/lib/service-pages";
 import { PRIMARY_SERVICES, SITE, SUPPORTING_SERVICES } from "@/lib/site-config";
 
-const TITLE =
-  "Tree Services in China Grove, Kannapolis, and greater Charlotte | Bukowski Tree Company";
+const TITLE = "Tree Services in China Grove & Kannapolis | Bukowski Tree Company";
 const DESCRIPTION =
   "Explore tree removal, emergency tree service, dangerous branch removal, trimming, storm cleanup, stump grinding, and related services from Bukowski Tree Company.";
 const BREADCRUMBS = [
@@ -52,7 +51,7 @@ function ServicesPage() {
               Tree services
             </p>
             <h1 className="mt-3 max-w-4xl font-display text-4xl font-semibold tracking-tight sm:text-5xl">
-              Tree service for China Grove, Kannapolis, and greater Charlotte properties
+              Tree services in China Grove, Kannapolis, and greater Charlotte
             </h1>
             <p className="mt-5 max-w-3xl text-base leading-7 text-[color:var(--forest-foreground)]/85 sm:text-lg">
               Bukowski Tree Company handles urgent tree concerns, planned removal and trimming,

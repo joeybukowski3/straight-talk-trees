@@ -1,8 +1,7 @@
 import { pageHead } from "@/lib/service-pages";
 import { SITE } from "@/lib/site-config";
 
-export const SERVICE_AREA_PAGE_TITLE =
-  "China Grove, Kannapolis & Charlotte Tree Service Areas | Bukowski Tree Company";
+export const SERVICE_AREA_PAGE_TITLE = "China Grove, Kannapolis & Charlotte Tree Service Areas";
 export const SERVICE_AREA_PAGE_DESCRIPTION =
   "Review Bukowski Tree Company's core China Grove and Kannapolis service area and extended reach across greater Charlotte, Lake Norman, and Union County, subject to job-specific availability.";
 export const SERVICE_AREA_RADIUS_METRES = 64374;
