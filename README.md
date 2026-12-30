@@ -75,7 +75,7 @@ Changing any of these variables in Vercel requires a new deployment to take effe
 
 ## Analytics
 
-Vercel Analytics and Vercel Speed Insights are initialized once in the root application shell. Conversion tracking uses anonymous event names only. Names, phone numbers, emails, ZIP codes, locations, selected services, urgency values, and project descriptions must not be attached to analytics events.
+Vercel Analytics and Vercel Speed Insights are initialized once in the root application shell. Conversion tracking uses anonymous event names only, sent to Vercel Analytics and Google Analytics. In Google Analytics, phone taps appear as `phone_click`, consultation-button taps as `consultation_click` (both with a `placement`), and delivered form requests as `generate_lead`. Names, phone numbers, emails, ZIP codes, locations, selected services, urgency values, and project descriptions must not be attached to analytics events.
 
 ## SEO and public discovery
 

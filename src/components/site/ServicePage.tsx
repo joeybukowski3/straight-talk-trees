@@ -7,6 +7,7 @@ import { Header } from "@/components/site/Header";
 import { MobileActionBar } from "@/components/site/MobileActionBar";
 import { SkipLink } from "@/components/site/SkipLink";
 import { trackConversion } from "@/lib/analytics";
+import { CITY_MARKETS } from "@/lib/charlotte-market";
 import type { ServicePageData } from "@/lib/service-pages";
 import { SITE } from "@/lib/site-config";
 
@@ -139,6 +140,20 @@ export function ServicePage({ page }: { page: ServicePageData }) {
               >
                 Service Areas
               </a>
+            </div>
+            <h2 className="mt-10 font-display text-3xl font-semibold tracking-tight text-[color:var(--forest)]">
+              Towns we serve
+            </h2>
+            <div className="mt-6 flex flex-wrap gap-3">
+              {Object.values(CITY_MARKETS).map((market) => (
+                <a
+                  key={market.path}
+                  href={market.path}
+                  className="rounded-md border border-[color:var(--border)] bg-[color:var(--cream)] px-4 py-3 text-sm font-semibold text-[color:var(--forest)] hover:border-[color:var(--forest)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--forest)]"
+                >
+                  {market.breadcrumbLabel}
+                </a>
+              ))}
             </div>
           </div>
         </section>

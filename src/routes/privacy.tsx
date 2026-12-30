@@ -78,8 +78,9 @@ function PrivacyPage() {
               <p className="mt-2">
                 The website may collect basic technical and analytics information, such as page
                 visits, device or browser information, performance measurements, and anonymous
-                interactions with calls-to-action. Form contents are not intentionally sent to
-                analytics services.
+                interactions with calls-to-action. This information is collected through Google
+                Analytics, which uses cookies, and Vercel Analytics. Form contents are not
+                intentionally sent to analytics services.
               </p>
             </section>
             <section>

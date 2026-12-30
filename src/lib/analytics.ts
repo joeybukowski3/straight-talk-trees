@@ -19,10 +19,37 @@ export type ConversionEvent =
   | "contact_form_success"
   | "contact_form_failure";
 
+type GoogleTag = (command: "event", eventName: string, params?: Record<string, string>) => void;
+
+/**
+ * Groups site events into a few Google Analytics names. `generate_lead` is
+ * Google's recommended name for a submitted inquiry. Only the button location
+ * is sent, never anything a visitor typed.
+ */
+export function toGoogleEvent(event: ConversionEvent): {
+  name: string;
+  params?: Record<string, string>;
+} {
+  if (event === "contact_form_success") return { name: "generate_lead" };
+
+  const click = /^(phone|consultation)_(.+)_click$/.exec(event);
+  if (click) return { name: `${click[1]}_click`, params: { placement: click[2] } };
+
+  return { name: event };
+}
+
 export function trackConversion(event: ConversionEvent) {
   try {
     track(event);
   } catch {
     // Analytics must never block calling or form submission.
+  }
+
+  try {
+    const { gtag } = window as Window & { gtag?: GoogleTag };
+    const { name, params } = toGoogleEvent(event);
+    gtag?.("event", name, params);
+  } catch {
+    // Same rule for Google Analytics, which ad blockers often remove.
   }
 }

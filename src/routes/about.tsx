@@ -10,9 +10,9 @@ import { trackConversion } from "@/lib/analytics";
 import { pageHead } from "@/lib/service-pages";
 import { SITE } from "@/lib/site-config";
 
-const TITLE = "About Bukowski Tree Company | China Grove & Kannapolis Tree Service";
+const TITLE = "About Bukowski Tree Company | China Grove, NC";
 const DESCRIPTION =
-  "Learn about Bukowski Tree Company, owner Jake Bukowski, and the straightforward tree-service approach used for China Grove, Kannapolis, and greater Charlotte properties.";
+  "Learn about Bukowski Tree Company, owner Jake Bukowski, and the straightforward tree-service approach used across China Grove, Kannapolis, and greater Charlotte.";
 const BREADCRUMBS = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
