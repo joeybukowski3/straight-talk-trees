@@ -94,7 +94,8 @@ export const WHY_POINTS: { title: string; description: string }[] = [
   },
   {
     title: "Local Small-Business Service",
-    description: "Customers work with a locally owned company serving Houston and Southeast Texas.",
+    description:
+      "Customers work with a locally owned company serving Concord, Kannapolis, and the Charlotte area.",
   },
 ];
 

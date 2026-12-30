@@ -103,11 +103,11 @@ test("remaining public routes use the production host for absolute SEO URLs", as
     await expect(page.locator('meta[property="og:url"]')).toHaveAttribute("content", canonical);
     await expect(page.locator('meta[property="og:image"]')).toHaveAttribute(
       "content",
-      "https://bukowskitrees.com/houston-tree-hero.jpg",
+      "https://bukowskitrees.com/charlotte-tree-service-og.jpg",
     );
     await expect(page.locator('meta[name="twitter:image"]')).toHaveAttribute(
       "content",
-      "https://bukowskitrees.com/houston-tree-hero.jpg",
+      "https://bukowskitrees.com/charlotte-tree-service-og.jpg",
     );
     if (schemas.length > 0) {
       expect(JSON.stringify(schemas)).toContain("https://bukowskitrees.com");

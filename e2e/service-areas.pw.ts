@@ -11,7 +11,7 @@ test("service-area search and navigation remain usable at a narrow mobile width"
   await expect(
     page.getByRole("heading", {
       level: 1,
-      name: "Tree Service Areas Around Houston & Southeast Texas",
+      name: "Tree Service Areas Around Concord, Kannapolis & Charlotte",
     }),
   ).toBeVisible();
   await expect(page.getByRole("heading", { level: 2, name: "Core Service Area" })).toBeVisible();
@@ -28,14 +28,14 @@ test("service-area search and navigation remain usable at a narrow mobile width"
   await cityTab.press("ArrowRight");
   await expect(zipTab).toHaveAttribute("aria-selected", "true");
 
-  await search.fill("77583");
+  await search.fill("28104");
   await expect(page.getByText(/1 ZIP code shown/)).toBeVisible();
   await expect(
     page.getByRole("table", {
       name: "ZIP codes in the selected group with communities and counties",
     }),
   ).toBeVisible();
-  await expect(page.getByRole("rowheader", { name: "77583" })).toBeVisible();
+  await expect(page.getByRole("rowheader", { name: "28104" })).toBeVisible();
 
   await search.clear();
   await expect(page.getByRole("group", { name: "ZIP group" })).toBeVisible();

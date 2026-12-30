@@ -5,13 +5,13 @@ export const SITE = {
   phoneHref: "tel:+19798248240",
   phoneE164: "+19798248240",
   url: "https://bukowskitrees.com",
-  tagline: "Houston’s Straightforward Tree Service Company.",
-  defaultTitle: "Bukowski Tree Company | Houston Tree Service",
+  tagline: "Concord and Kannapolis’s Straightforward Tree Service Company.",
+  defaultTitle: "Bukowski Tree Company | Concord & Kannapolis Tree Service",
   defaultDescription:
-    "Tree removal, dangerous branch removal, trimming, storm cleanup, and emergency calls for Houston and Southeast Texas.",
-  region: "Houston and Southeast Texas",
-  socialImagePath: "/houston-tree-hero.jpg",
-  socialImageAlt: "Tree service work in Houston and Southeast Texas",
+    "Tree removal, dangerous branch removal, trimming, storm cleanup, and emergency calls for Concord, Kannapolis, and the Charlotte area.",
+  region: "Concord, Kannapolis, and the Charlotte area",
+  socialImagePath: "/charlotte-tree-service-og.jpg",
+  socialImageAlt: "Bukowski Tree Company tree service for Concord, Kannapolis, and Charlotte, NC",
 } as const;
 
 export const SITE_URL = new URL(SITE.url);
@@ -143,7 +143,7 @@ export const FAQS = [
   {
     question: "Do you serve my area?",
     answer:
-      "The company serves Houston and Southeast Texas. Availability depends on the property location and current scheduling, so call to confirm coverage or include your ZIP code or general location in the consultation form.",
+      "The company serves Concord, Kannapolis, and the Charlotte area. Availability depends on the property location and current scheduling, so call to confirm coverage or include your ZIP code or general location in the consultation form.",
   },
   {
     question: "Are consultations free?",

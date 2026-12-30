@@ -14,9 +14,9 @@ import { Footer } from "@/components/site/Footer";
 import { MobileActionBar } from "@/components/site/MobileActionBar";
 import { FAQS, SITE, SERVICES, absoluteUrl } from "@/lib/site-config";
 
-const TITLE = "Tree Service in Houston, TX | Bukowski Tree Company";
+const TITLE = "Tree Service in Concord & Kannapolis, NC | Bukowski Tree Company";
 const DESCRIPTION =
-  "Tree removal, dangerous branch removal, trimming, storm cleanup, and emergency calls throughout Houston and Southeast Texas.";
+  "Tree removal, dangerous branch removal, trimming, storm cleanup, and emergency calls throughout Concord, Kannapolis, and the Charlotte area.";
 
 const LOCAL_BUSINESS_JSONLD = {
   "@context": "https://schema.org",
@@ -28,15 +28,20 @@ const LOCAL_BUSINESS_JSONLD = {
   description: DESCRIPTION,
   founder: { "@type": "Person", name: SITE.ownerName },
   areaServed: [
-    { "@type": "City", name: "Houston" },
-    { "@type": "AdministrativeArea", name: "Southeast Texas" },
+    { "@type": "City", name: "Concord" },
+    { "@type": "City", name: "Kannapolis" },
+    { "@type": "City", name: "Harrisburg" },
+    { "@type": "City", name: "Charlotte" },
+    { "@type": "AdministrativeArea", name: "Cabarrus County, NC" },
+    { "@type": "AdministrativeArea", name: "Mecklenburg County, NC" },
+    { "@type": "AdministrativeArea", name: "Rowan County, NC" },
   ],
   image: absoluteUrl(SITE.socialImagePath),
   contactPoint: {
     "@type": "ContactPoint",
     telephone: SITE.phoneE164,
     contactType: "customer service",
-    areaServed: "US-TX",
+    areaServed: "US-NC",
   },
   makesOffer: SERVICES.map((name) => ({
     "@type": "Offer",

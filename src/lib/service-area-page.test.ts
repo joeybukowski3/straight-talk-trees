@@ -27,7 +27,7 @@ describe("service-area SEO", () => {
     const head = serviceAreaPageHead();
     const schema = JSON.parse(head.scripts[0]!.children);
 
-    expect(SERVICE_AREA_RADIUS_METRES).toBe(160934);
+    expect(SERVICE_AREA_RADIUS_METRES).toBe(64374);
     expect(schema).toEqual(SERVICE_AREA_BUSINESS_SCHEMA);
     expect(schema).toMatchObject({
       "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],

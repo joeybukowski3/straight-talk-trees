@@ -2,12 +2,12 @@ import { pageHead } from "@/lib/service-pages";
 import { SITE } from "@/lib/site-config";
 
 export const SERVICE_AREA_PAGE_TITLE =
-  "Houston and Southeast Texas Tree Service Areas | Bukowski Tree Company";
+  "Concord, Kannapolis & Charlotte Tree Service Areas | Bukowski Tree Company";
 export const SERVICE_AREA_PAGE_DESCRIPTION =
-  "Review Bukowski Tree Company's core South Houston service area and extended roughly 100-mile reach across Houston and Southeast Texas, subject to job-specific availability.";
-export const SERVICE_AREA_RADIUS_METRES = 160934;
+  "Review Bukowski Tree Company's core Concord and Kannapolis service area and extended reach across Charlotte, Lake Norman, Union County, and Salisbury, subject to job-specific availability.";
+export const SERVICE_AREA_RADIUS_METRES = 64374;
 export const SERVICE_AREA_SCHEMA_DESCRIPTION =
-  "Approximate 100-mile service reach from South Houston for worthwhile projects; availability varies by job scope, travel, scheduling, access, and urgency.";
+  "Approximate 40-mile service reach from Concord and Kannapolis, NC; availability varies by job scope, travel, scheduling, access, and urgency.";
 
 export const SERVICE_AREA_BUSINESS_SCHEMA = {
   "@context": "https://schema.org",
@@ -20,8 +20,8 @@ export const SERVICE_AREA_BUSINESS_SCHEMA = {
     "@type": "GeoCircle",
     geoMidpoint: {
       "@type": "GeoCoordinates",
-      latitude: 29.661024,
-      longitude: -95.228361,
+      latitude: 35.445,
+      longitude: -80.6,
     },
     geoRadius: SERVICE_AREA_RADIUS_METRES,
     description: SERVICE_AREA_SCHEMA_DESCRIPTION,

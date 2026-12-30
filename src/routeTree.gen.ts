@@ -13,11 +13,16 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as CharlotteTreeServiceRouteImport } from './routes/charlotte-tree-service'
 import { Route as CommercialTreeServiceRouteImport } from './routes/commercial-tree-service'
+import { Route as ConcordTreeServiceRouteImport } from './routes/concord-tree-service'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DangerousBranchRemovalRouteImport } from './routes/dangerous-branch-removal'
 import { Route as EmergencyTreeServiceRouteImport } from './routes/emergency-tree-service'
 import { Route as FallenTreeRemovalRouteImport } from './routes/fallen-tree-removal'
+import { Route as HarrisburgTreeServiceRouteImport } from './routes/harrisburg-tree-service'
+import { Route as HuntersvilleTreeServiceRouteImport } from './routes/huntersville-tree-service'
+import { Route as KannapolisTreeServiceRouteImport } from './routes/kannapolis-tree-service'
 import { Route as LandClearingRouteImport } from './routes/land-clearing'
+import { Route as MooresvilleTreeServiceRouteImport } from './routes/mooresville-tree-service'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as ServiceAreasRouteImport } from './routes/service-areas'
 import { Route as ServicesRouteImport } from './routes/services'
@@ -47,6 +52,11 @@ const CommercialTreeServiceRoute = CommercialTreeServiceRouteImport.update({
   path: '/commercial-tree-service',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ConcordTreeServiceRoute = ConcordTreeServiceRouteImport.update({
+  id: '/concord-tree-service',
+  path: '/concord-tree-service',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
@@ -67,9 +77,29 @@ const FallenTreeRemovalRoute = FallenTreeRemovalRouteImport.update({
   path: '/fallen-tree-removal',
   getParentRoute: () => rootRouteImport,
 } as any)
+const HarrisburgTreeServiceRoute = HarrisburgTreeServiceRouteImport.update({
+  id: '/harrisburg-tree-service',
+  path: '/harrisburg-tree-service',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HuntersvilleTreeServiceRoute = HuntersvilleTreeServiceRouteImport.update({
+  id: '/huntersville-tree-service',
+  path: '/huntersville-tree-service',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KannapolisTreeServiceRoute = KannapolisTreeServiceRouteImport.update({
+  id: '/kannapolis-tree-service',
+  path: '/kannapolis-tree-service',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LandClearingRoute = LandClearingRouteImport.update({
   id: '/land-clearing',
   path: '/land-clearing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MooresvilleTreeServiceRoute = MooresvilleTreeServiceRouteImport.update({
+  id: '/mooresville-tree-service',
+  path: '/mooresville-tree-service',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PrivacyRoute = PrivacyRouteImport.update({
@@ -118,11 +148,16 @@ export interface FileRoutesByFullPath {
   '/about': typeof AboutRoute
   '/charlotte-tree-service': typeof CharlotteTreeServiceRoute
   '/commercial-tree-service': typeof CommercialTreeServiceRoute
+  '/concord-tree-service': typeof ConcordTreeServiceRoute
   '/contact': typeof ContactRoute
   '/dangerous-branch-removal': typeof DangerousBranchRemovalRoute
   '/emergency-tree-service': typeof EmergencyTreeServiceRoute
   '/fallen-tree-removal': typeof FallenTreeRemovalRoute
+  '/harrisburg-tree-service': typeof HarrisburgTreeServiceRoute
+  '/huntersville-tree-service': typeof HuntersvilleTreeServiceRoute
+  '/kannapolis-tree-service': typeof KannapolisTreeServiceRoute
   '/land-clearing': typeof LandClearingRoute
+  '/mooresville-tree-service': typeof MooresvilleTreeServiceRoute
   '/privacy': typeof PrivacyRoute
   '/service-areas': typeof ServiceAreasRoute
   '/services': typeof ServicesRoute
@@ -137,11 +172,16 @@ export interface FileRoutesByTo {
   '/about': typeof AboutRoute
   '/charlotte-tree-service': typeof CharlotteTreeServiceRoute
   '/commercial-tree-service': typeof CommercialTreeServiceRoute
+  '/concord-tree-service': typeof ConcordTreeServiceRoute
   '/contact': typeof ContactRoute
   '/dangerous-branch-removal': typeof DangerousBranchRemovalRoute
   '/emergency-tree-service': typeof EmergencyTreeServiceRoute
   '/fallen-tree-removal': typeof FallenTreeRemovalRoute
+  '/harrisburg-tree-service': typeof HarrisburgTreeServiceRoute
+  '/huntersville-tree-service': typeof HuntersvilleTreeServiceRoute
+  '/kannapolis-tree-service': typeof KannapolisTreeServiceRoute
   '/land-clearing': typeof LandClearingRoute
+  '/mooresville-tree-service': typeof MooresvilleTreeServiceRoute
   '/privacy': typeof PrivacyRoute
   '/service-areas': typeof ServiceAreasRoute
   '/services': typeof ServicesRoute
@@ -157,11 +197,16 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/charlotte-tree-service': typeof CharlotteTreeServiceRoute
   '/commercial-tree-service': typeof CommercialTreeServiceRoute
+  '/concord-tree-service': typeof ConcordTreeServiceRoute
   '/contact': typeof ContactRoute
   '/dangerous-branch-removal': typeof DangerousBranchRemovalRoute
   '/emergency-tree-service': typeof EmergencyTreeServiceRoute
   '/fallen-tree-removal': typeof FallenTreeRemovalRoute
+  '/harrisburg-tree-service': typeof HarrisburgTreeServiceRoute
+  '/huntersville-tree-service': typeof HuntersvilleTreeServiceRoute
+  '/kannapolis-tree-service': typeof KannapolisTreeServiceRoute
   '/land-clearing': typeof LandClearingRoute
+  '/mooresville-tree-service': typeof MooresvilleTreeServiceRoute
   '/privacy': typeof PrivacyRoute
   '/service-areas': typeof ServiceAreasRoute
   '/services': typeof ServicesRoute
@@ -178,11 +223,16 @@ export interface FileRouteTypes {
     | '/about'
     | '/charlotte-tree-service'
     | '/commercial-tree-service'
+    | '/concord-tree-service'
     | '/contact'
     | '/dangerous-branch-removal'
     | '/emergency-tree-service'
     | '/fallen-tree-removal'
+    | '/harrisburg-tree-service'
+    | '/huntersville-tree-service'
+    | '/kannapolis-tree-service'
     | '/land-clearing'
+    | '/mooresville-tree-service'
     | '/privacy'
     | '/service-areas'
     | '/services'
@@ -197,11 +247,16 @@ export interface FileRouteTypes {
     | '/about'
     | '/charlotte-tree-service'
     | '/commercial-tree-service'
+    | '/concord-tree-service'
     | '/contact'
     | '/dangerous-branch-removal'
     | '/emergency-tree-service'
     | '/fallen-tree-removal'
+    | '/harrisburg-tree-service'
+    | '/huntersville-tree-service'
+    | '/kannapolis-tree-service'
     | '/land-clearing'
+    | '/mooresville-tree-service'
     | '/privacy'
     | '/service-areas'
     | '/services'
@@ -216,11 +271,16 @@ export interface FileRouteTypes {
     | '/about'
     | '/charlotte-tree-service'
     | '/commercial-tree-service'
+    | '/concord-tree-service'
     | '/contact'
     | '/dangerous-branch-removal'
     | '/emergency-tree-service'
     | '/fallen-tree-removal'
+    | '/harrisburg-tree-service'
+    | '/huntersville-tree-service'
+    | '/kannapolis-tree-service'
     | '/land-clearing'
+    | '/mooresville-tree-service'
     | '/privacy'
     | '/service-areas'
     | '/services'
@@ -236,11 +296,16 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   CharlotteTreeServiceRoute: typeof CharlotteTreeServiceRoute
   CommercialTreeServiceRoute: typeof CommercialTreeServiceRoute
+  ConcordTreeServiceRoute: typeof ConcordTreeServiceRoute
   ContactRoute: typeof ContactRoute
   DangerousBranchRemovalRoute: typeof DangerousBranchRemovalRoute
   EmergencyTreeServiceRoute: typeof EmergencyTreeServiceRoute
   FallenTreeRemovalRoute: typeof FallenTreeRemovalRoute
+  HarrisburgTreeServiceRoute: typeof HarrisburgTreeServiceRoute
+  HuntersvilleTreeServiceRoute: typeof HuntersvilleTreeServiceRoute
+  KannapolisTreeServiceRoute: typeof KannapolisTreeServiceRoute
   LandClearingRoute: typeof LandClearingRoute
+  MooresvilleTreeServiceRoute: typeof MooresvilleTreeServiceRoute
   PrivacyRoute: typeof PrivacyRoute
   ServiceAreasRoute: typeof ServiceAreasRoute
   ServicesRoute: typeof ServicesRoute
@@ -281,6 +346,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CommercialTreeServiceRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/concord-tree-service': {
+      id: '/concord-tree-service'
+      path: '/concord-tree-service'
+      fullPath: '/concord-tree-service'
+      preLoaderRoute: typeof ConcordTreeServiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/contact': {
       id: '/contact'
       path: '/contact'
@@ -309,11 +381,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FallenTreeRemovalRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/harrisburg-tree-service': {
+      id: '/harrisburg-tree-service'
+      path: '/harrisburg-tree-service'
+      fullPath: '/harrisburg-tree-service'
+      preLoaderRoute: typeof HarrisburgTreeServiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/huntersville-tree-service': {
+      id: '/huntersville-tree-service'
+      path: '/huntersville-tree-service'
+      fullPath: '/huntersville-tree-service'
+      preLoaderRoute: typeof HuntersvilleTreeServiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kannapolis-tree-service': {
+      id: '/kannapolis-tree-service'
+      path: '/kannapolis-tree-service'
+      fullPath: '/kannapolis-tree-service'
+      preLoaderRoute: typeof KannapolisTreeServiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/land-clearing': {
       id: '/land-clearing'
       path: '/land-clearing'
       fullPath: '/land-clearing'
       preLoaderRoute: typeof LandClearingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mooresville-tree-service': {
+      id: '/mooresville-tree-service'
+      path: '/mooresville-tree-service'
+      fullPath: '/mooresville-tree-service'
+      preLoaderRoute: typeof MooresvilleTreeServiceRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/privacy': {
@@ -380,11 +480,16 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   CharlotteTreeServiceRoute: CharlotteTreeServiceRoute,
   CommercialTreeServiceRoute: CommercialTreeServiceRoute,
+  ConcordTreeServiceRoute: ConcordTreeServiceRoute,
   ContactRoute: ContactRoute,
   DangerousBranchRemovalRoute: DangerousBranchRemovalRoute,
   EmergencyTreeServiceRoute: EmergencyTreeServiceRoute,
   FallenTreeRemovalRoute: FallenTreeRemovalRoute,
+  HarrisburgTreeServiceRoute: HarrisburgTreeServiceRoute,
+  HuntersvilleTreeServiceRoute: HuntersvilleTreeServiceRoute,
+  KannapolisTreeServiceRoute: KannapolisTreeServiceRoute,
   LandClearingRoute: LandClearingRoute,
+  MooresvilleTreeServiceRoute: MooresvilleTreeServiceRoute,
   PrivacyRoute: PrivacyRoute,
   ServiceAreasRoute: ServiceAreasRoute,
   ServicesRoute: ServicesRoute,
