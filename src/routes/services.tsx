@@ -11,7 +11,7 @@ import { pageHead } from "@/lib/service-pages";
 import { PRIMARY_SERVICES, SITE, SUPPORTING_SERVICES } from "@/lib/site-config";
 
 const TITLE =
-  "Tree Services in Concord, Kannapolis, and the Charlotte area | Bukowski Tree Company";
+  "Tree Services in China Grove, Kannapolis, and greater Charlotte | Bukowski Tree Company";
 const DESCRIPTION =
   "Explore tree removal, emergency tree service, dangerous branch removal, trimming, storm cleanup, stump grinding, and related services from Bukowski Tree Company.";
 const BREADCRUMBS = [
@@ -52,7 +52,7 @@ function ServicesPage() {
               Tree services
             </p>
             <h1 className="mt-3 max-w-4xl font-display text-4xl font-semibold tracking-tight sm:text-5xl">
-              Tree service for Concord, Kannapolis, and the Charlotte area properties
+              Tree service for China Grove, Kannapolis, and greater Charlotte properties
             </h1>
             <p className="mt-5 max-w-3xl text-base leading-7 text-[color:var(--forest-foreground)]/85 sm:text-lg">
               Bukowski Tree Company handles urgent tree concerns, planned removal and trimming,
@@ -157,7 +157,7 @@ function ServicesPage() {
                 Confirm service availability
               </h2>
               <p className="mt-4 leading-7 text-[color:var(--foreground)]/80">
-                Service is focused on Concord, Kannapolis, and the Charlotte area. Availability
+                Service is focused on China Grove, Kannapolis, and greater Charlotte. Availability
                 depends on the property location, requested work, access, urgency, and current
                 scheduling.
               </p>

@@ -95,7 +95,7 @@ export const WHY_POINTS: { title: string; description: string }[] = [
   {
     title: "Local Small Business",
     description:
-      "You deal directly with a locally owned company serving Concord, Kannapolis, and the Charlotte area.",
+      "You deal directly with a locally owned company serving China Grove, Kannapolis, and greater Charlotte.",
   },
 ];
 

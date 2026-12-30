@@ -5,14 +5,19 @@ const linkClass =
 
 const MARKET_CARDS = [
   {
-    market: CITY_MARKETS.concord,
+    market: CITY_MARKETS.chinaGrove,
     blurb:
-      "Home base. Removal, trimming, stump grinding, and emergency calls across Concord, Harrisburg, Midland, and Mount Pleasant.",
+      "Home base. Removal, trimming, stump grinding, and emergency calls for China Grove, Landis, Rockwell, and southern Rowan County.",
   },
   {
     market: CITY_MARKETS.kannapolis,
     blurb:
       "Fast scheduling for Kannapolis, China Grove, Landis, and nearby Rowan and Cabarrus communities.",
+  },
+  {
+    market: CITY_MARKETS.concord,
+    blurb:
+      "Removal, trimming, stump grinding, and emergency calls across Concord, Harrisburg, Midland, and Mount Pleasant.",
   },
   {
     market: CITY_MARKETS.charlotte,
@@ -27,14 +32,14 @@ export function Markets() {
       <div className="section-shell section-pad">
         <p className="type-eyebrow text-[color:var(--forest)]">Where we work</p>
         <h2 className="type-h2 mt-2 max-w-[22ch] text-[color:var(--forest)]">
-          Concord, Kannapolis &amp; the Charlotte Area
+          China Grove, Kannapolis &amp; Greater Charlotte
         </h2>
         <p className="type-body mt-4 max-w-2xl text-[color:var(--foreground)]/85">
-          Bukowski Tree Company takes residential and commercial tree work across Cabarrus, Rowan,
+          Bukowski Tree Company takes residential and commercial tree work across Rowan, Cabarrus,
           and Mecklenburg counties. Availability depends on the property, requested work, access,
           and current scheduling.
         </p>
-        <div className="mt-8 grid gap-4 md:grid-cols-3">
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {MARKET_CARDS.map(({ market, blurb }) => (
             <article
               key={market.path}

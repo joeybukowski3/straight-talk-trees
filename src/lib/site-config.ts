@@ -5,13 +5,14 @@ export const SITE = {
   phoneHref: "tel:+19798248240",
   phoneE164: "+19798248240",
   url: "https://bukowskitrees.com",
-  tagline: "Concord and Kannapolis’s Straightforward Tree Service Company.",
-  defaultTitle: "Bukowski Tree Company | Concord & Kannapolis Tree Service",
+  tagline: "China Grove and Kannapolis’s Straightforward Tree Service Company.",
+  defaultTitle: "Bukowski Tree Company | China Grove & Kannapolis Tree Service",
   defaultDescription:
-    "Tree removal, dangerous branch removal, trimming, storm cleanup, and emergency calls for Concord, Kannapolis, and the Charlotte area.",
-  region: "Concord, Kannapolis, and the Charlotte area",
+    "Tree removal, dangerous branch removal, trimming, storm cleanup, and emergency calls for China Grove, Kannapolis, and greater Charlotte.",
+  region: "China Grove, Kannapolis, and greater Charlotte",
   socialImagePath: "/charlotte-tree-service-og.jpg",
-  socialImageAlt: "Bukowski Tree Company tree service for Concord, Kannapolis, and Charlotte, NC",
+  socialImageAlt:
+    "Bukowski Tree Company tree service for China Grove, Kannapolis, and Charlotte, NC",
 } as const;
 
 export const SITE_URL = new URL(SITE.url);
@@ -143,7 +144,7 @@ export const FAQS = [
   {
     question: "Do you serve my area?",
     answer:
-      "The company serves Concord, Kannapolis, and the Charlotte area. Availability depends on the property location and current scheduling, so call to confirm coverage or include your ZIP code or general location in the consultation form.",
+      "The company serves China Grove, Kannapolis, and greater Charlotte. Availability depends on the property location and current scheduling, so call to confirm coverage or include your ZIP code or general location in the consultation form.",
   },
   {
     question: "Are consultations free?",

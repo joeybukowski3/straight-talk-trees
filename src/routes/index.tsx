@@ -15,9 +15,9 @@ import { Footer } from "@/components/site/Footer";
 import { MobileActionBar } from "@/components/site/MobileActionBar";
 import { FAQS, SITE, SERVICES, absoluteUrl } from "@/lib/site-config";
 
-const TITLE = "Tree Service in Concord & Kannapolis, NC | Bukowski Tree Company";
+const TITLE = "Tree Service in China Grove & Kannapolis, NC | Bukowski Tree Company";
 const DESCRIPTION =
-  "Tree removal, dangerous branch removal, trimming, storm cleanup, and emergency calls throughout Concord, Kannapolis, and the Charlotte area.";
+  "Tree removal, dangerous branch removal, trimming, storm cleanup, and emergency calls throughout China Grove, Kannapolis, and greater Charlotte.";
 
 const LOCAL_BUSINESS_JSONLD = {
   "@context": "https://schema.org",
@@ -29,8 +29,9 @@ const LOCAL_BUSINESS_JSONLD = {
   description: DESCRIPTION,
   founder: { "@type": "Person", name: SITE.ownerName },
   areaServed: [
-    { "@type": "City", name: "Concord" },
+    { "@type": "City", name: "China Grove" },
     { "@type": "City", name: "Kannapolis" },
+    { "@type": "City", name: "Concord" },
     { "@type": "City", name: "Harrisburg" },
     { "@type": "City", name: "Charlotte" },
     { "@type": "AdministrativeArea", name: "Cabarrus County, NC" },

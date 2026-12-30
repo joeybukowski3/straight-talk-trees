@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as CharlotteTreeServiceRouteImport } from './routes/charlotte-tree-service'
+import { Route as ChinaGroveTreeServiceRouteImport } from './routes/china-grove-tree-service'
 import { Route as CommercialTreeServiceRouteImport } from './routes/commercial-tree-service'
 import { Route as ConcordTreeServiceRouteImport } from './routes/concord-tree-service'
 import { Route as ContactRouteImport } from './routes/contact'
@@ -45,6 +46,11 @@ const AboutRoute = AboutRouteImport.update({
 const CharlotteTreeServiceRoute = CharlotteTreeServiceRouteImport.update({
   id: '/charlotte-tree-service',
   path: '/charlotte-tree-service',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ChinaGroveTreeServiceRoute = ChinaGroveTreeServiceRouteImport.update({
+  id: '/china-grove-tree-service',
+  path: '/china-grove-tree-service',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CommercialTreeServiceRoute = CommercialTreeServiceRouteImport.update({
@@ -147,6 +153,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/charlotte-tree-service': typeof CharlotteTreeServiceRoute
+  '/china-grove-tree-service': typeof ChinaGroveTreeServiceRoute
   '/commercial-tree-service': typeof CommercialTreeServiceRoute
   '/concord-tree-service': typeof ConcordTreeServiceRoute
   '/contact': typeof ContactRoute
@@ -171,6 +178,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/charlotte-tree-service': typeof CharlotteTreeServiceRoute
+  '/china-grove-tree-service': typeof ChinaGroveTreeServiceRoute
   '/commercial-tree-service': typeof CommercialTreeServiceRoute
   '/concord-tree-service': typeof ConcordTreeServiceRoute
   '/contact': typeof ContactRoute
@@ -196,6 +204,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/charlotte-tree-service': typeof CharlotteTreeServiceRoute
+  '/china-grove-tree-service': typeof ChinaGroveTreeServiceRoute
   '/commercial-tree-service': typeof CommercialTreeServiceRoute
   '/concord-tree-service': typeof ConcordTreeServiceRoute
   '/contact': typeof ContactRoute
@@ -222,6 +231,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/charlotte-tree-service'
+    | '/china-grove-tree-service'
     | '/commercial-tree-service'
     | '/concord-tree-service'
     | '/contact'
@@ -246,6 +256,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/charlotte-tree-service'
+    | '/china-grove-tree-service'
     | '/commercial-tree-service'
     | '/concord-tree-service'
     | '/contact'
@@ -270,6 +281,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/charlotte-tree-service'
+    | '/china-grove-tree-service'
     | '/commercial-tree-service'
     | '/concord-tree-service'
     | '/contact'
@@ -295,6 +307,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   CharlotteTreeServiceRoute: typeof CharlotteTreeServiceRoute
+  ChinaGroveTreeServiceRoute: typeof ChinaGroveTreeServiceRoute
   CommercialTreeServiceRoute: typeof CommercialTreeServiceRoute
   ConcordTreeServiceRoute: typeof ConcordTreeServiceRoute
   ContactRoute: typeof ContactRoute
@@ -337,6 +350,13 @@ declare module '@tanstack/react-router' {
       path: '/charlotte-tree-service'
       fullPath: '/charlotte-tree-service'
       preLoaderRoute: typeof CharlotteTreeServiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/china-grove-tree-service': {
+      id: '/china-grove-tree-service'
+      path: '/china-grove-tree-service'
+      fullPath: '/china-grove-tree-service'
+      preLoaderRoute: typeof ChinaGroveTreeServiceRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/commercial-tree-service': {
@@ -479,6 +499,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   CharlotteTreeServiceRoute: CharlotteTreeServiceRoute,
+  ChinaGroveTreeServiceRoute: ChinaGroveTreeServiceRoute,
   CommercialTreeServiceRoute: CommercialTreeServiceRoute,
   ConcordTreeServiceRoute: ConcordTreeServiceRoute,
   ContactRoute: ContactRoute,

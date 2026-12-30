@@ -12,11 +12,11 @@ export type ServiceAreaZip = {
 };
 
 /**
- * Geographic center: between Concord and Kannapolis, North Carolina
- * (approx. 35.445, -80.600). The site does not publish a street address
+ * Geographic center: China Grove, North Carolina
+ * (approx. 35.569, -80.582). The site does not publish a street address
  * (service-area business).
  *
- * Core area: Concord, Kannapolis, and nearby Cabarrus/Rowan communities.
+ * Core area: China Grove, Kannapolis, and nearby Cabarrus/Rowan communities.
  * Extended area: Charlotte, Lake Norman, Union County, Salisbury, and Stanly
  * County, roughly 40 miles out. ZIP/city pairs follow USPS city names;
  * PO-box-only ZIPs are excluded. Re-verify against the USPS ZIP Code Lookup
@@ -85,14 +85,14 @@ export const SERVICE_AREAS = [
 ] as const satisfies readonly ServiceArea[];
 
 export const LOCAL_FOCUS_NAMES = [
-  "Concord",
-  "Kannapolis",
-  "Harrisburg",
-  "Midland",
-  "Mount Pleasant",
   "China Grove",
+  "Kannapolis",
   "Landis",
-  "Locust",
+  "Rockwell",
+  "Faith",
+  "Salisbury",
+  "Concord",
+  "Harrisburg",
 ] as const;
 
 export const SERVICE_AREA_ZIPS: readonly ServiceAreaZip[] = Array.from(

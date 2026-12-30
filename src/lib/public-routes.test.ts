@@ -17,6 +17,7 @@ const EXPECTED_PUBLIC_ROUTES = [
   "/commercial-tree-service",
   "/land-clearing",
   "/service-areas",
+  "/china-grove-tree-service",
   "/concord-tree-service",
   "/kannapolis-tree-service",
   "/harrisburg-tree-service",

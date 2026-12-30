@@ -10,9 +10,9 @@ import { trackConversion } from "@/lib/analytics";
 import { pageHead } from "@/lib/service-pages";
 import { SITE } from "@/lib/site-config";
 
-const TITLE = "About Bukowski Tree Company | Concord & Kannapolis Tree Service";
+const TITLE = "About Bukowski Tree Company | China Grove & Kannapolis Tree Service";
 const DESCRIPTION =
-  "Learn about Bukowski Tree Company, owner Jake Bukowski, and the straightforward tree-service approach used for Concord, Kannapolis, and the Charlotte area properties.";
+  "Learn about Bukowski Tree Company, owner Jake Bukowski, and the straightforward tree-service approach used for China Grove, Kannapolis, and greater Charlotte properties.";
 const BREADCRUMBS = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
@@ -101,7 +101,7 @@ function AboutPage() {
                 Service area
               </h2>
               <p className="mt-3 leading-7 text-[color:var(--foreground)]/80">
-                Service is focused on Concord, Kannapolis, and the Charlotte area, subject to
+                Service is focused on China Grove, Kannapolis, and greater Charlotte, subject to
                 property-specific availability.
               </p>
               <a

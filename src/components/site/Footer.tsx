@@ -26,7 +26,7 @@ export function Footer() {
               </a>
             </p>
             <p className="mt-1 text-sm">
-              Serving Concord, Kannapolis, Harrisburg &amp; the Charlotte area, NC
+              Serving China Grove, Kannapolis &amp; greater Charlotte, NC
             </p>
           </div>
 
@@ -115,6 +115,11 @@ export function Footer() {
                 <Link to="/service-areas" className="hover:text-[color:var(--amber-cta)]">
                   Service Areas
                 </Link>
+              </li>
+              <li>
+                <a href="/china-grove-tree-service" className="hover:text-[color:var(--amber-cta)]">
+                  China Grove Tree Service
+                </a>
               </li>
               <li>
                 <a href="/concord-tree-service" className="hover:text-[color:var(--amber-cta)]">

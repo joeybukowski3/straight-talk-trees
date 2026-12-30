@@ -21,7 +21,7 @@ const baseSubmission: ContactSubmissionInput = {
   email: "jane@example.com",
   service: "Tree Removal",
   urgency: "Same day",
-  location: "77002",
+  location: "28023",
   description: "A large limb is hanging over the driveway.",
   website: "",
   sourcePath: "/contact",
