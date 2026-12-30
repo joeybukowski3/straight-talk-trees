@@ -11,7 +11,7 @@ test("service-area search and navigation remain usable at a narrow mobile width"
   await expect(
     page.getByRole("heading", {
       level: 1,
-      name: "Tree Service Areas Around Concord, Kannapolis & Charlotte",
+      name: "Tree Service Areas Around China Grove, Kannapolis & Charlotte",
     }),
   ).toBeVisible();
   await expect(page.getByRole("heading", { level: 2, name: "Core Service Area" })).toBeVisible();

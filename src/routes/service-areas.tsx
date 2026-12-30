@@ -143,12 +143,12 @@ function ServiceAreasPage() {
               Service areas
             </p>
             <h1 className="mt-2 max-w-4xl font-display text-4xl font-semibold tracking-tight sm:text-5xl">
-              Tree Service Areas Around Concord, Kannapolis &amp; Charlotte
+              Tree Service Areas Around China Grove, Kannapolis &amp; Charlotte
             </h1>
             <p className="mt-4 max-w-3xl text-base leading-7 text-[color:var(--forest-foreground)]/85 sm:text-lg">
-              Our core service area is Concord, Kannapolis, and nearby Cabarrus and Rowan County
-              communities, with an extended reach of roughly 40 miles into Charlotte, Lake Norman,
-              Union County, and Salisbury.
+              Our core service area is China Grove, Kannapolis, and nearby Rowan and Cabarrus County
+              communities, with an extended reach of roughly 40 miles into greater Charlotte, Lake
+              Norman, and Union County.
             </p>
             <a
               href="#charlotte-metro"
@@ -165,8 +165,8 @@ function ServiceAreasPage() {
               Core Service Area
             </h2>
             <p className="mt-2 max-w-3xl text-sm leading-6 text-[color:var(--foreground)]/70">
-              These Concord and Kannapolis-area communities are closest to our home base. They are
-              generally the most convenient for routine scheduling, subject to the job, access,
+              These China Grove and Kannapolis-area communities are closest to our home base. They
+              are generally the most convenient for routine scheduling, subject to the job, access,
               urgency, and current availability.
             </p>
             <ul className="mt-5 grid grid-cols-2 gap-x-5 gap-y-2 text-sm sm:grid-cols-3 lg:grid-cols-5">
@@ -189,10 +189,10 @@ function ServiceAreasPage() {
                 Extended Service Area
               </h2>
               <p className="mt-3 max-w-3xl leading-7 text-[color:var(--foreground)]/80">
-                Bukowski Tree Company also travels roughly 40 miles from Concord and Kannapolis into
-                Charlotte, Huntersville, Mooresville, Mint Hill, Matthews, Monroe, Salisbury, and
-                nearby communities. Extended-area availability depends on job scope, travel,
-                scheduling, property access, and urgency.
+                Bukowski Tree Company also travels roughly 40 miles from China Grove into Charlotte,
+                Huntersville, Mooresville, Mint Hill, Matthews, Monroe, and nearby communities.
+                Extended-area availability depends on job scope, travel, scheduling, property
+                access, and urgency.
               </p>
             </div>
             <div className="rounded-md border border-[color:var(--border)] bg-white p-5">
@@ -222,11 +222,11 @@ function ServiceAreasPage() {
               City pages
             </p>
             <h2 className="mt-2 font-display text-2xl font-semibold text-[color:var(--forest)] sm:text-3xl">
-              Concord, Kannapolis &amp; Charlotte
+              China Grove, Kannapolis &amp; Charlotte
             </h2>
             <p className="mt-3 max-w-3xl leading-7 text-[color:var(--foreground)]/80">
               Removal, emergency calls, trimming, storm cleanup, stump grinding, and land clearing
-              across Cabarrus, Rowan, and Mecklenburg counties. Availability depends on the job,
+              across Rowan, Cabarrus, and Mecklenburg counties. Availability depends on the job,
               property access, travel, and current scheduling.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">

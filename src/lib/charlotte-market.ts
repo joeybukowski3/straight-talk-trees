@@ -15,6 +15,7 @@ export type CityMarket = {
 };
 
 export const CHARLOTTE_HUB_PATH = "/charlotte-tree-service";
+export const CHINA_GROVE_PATH = "/china-grove-tree-service";
 export const CONCORD_PATH = "/concord-tree-service";
 export const KANNAPOLIS_PATH = "/kannapolis-tree-service";
 export const HARRISBURG_PATH = "/harrisburg-tree-service";
@@ -34,6 +35,17 @@ export const CHARLOTTE_COMMUNITIES = [
   "Concord",
   "Belmont",
   "Fort Mill",
+] as const;
+
+export const CHINA_GROVE_COMMUNITIES = [
+  "China Grove",
+  "Landis",
+  "Kannapolis",
+  "Rockwell",
+  "Faith",
+  "Salisbury",
+  "Mount Ulla",
+  "Concord",
 ] as const;
 
 export const CONCORD_COMMUNITIES = [
@@ -86,6 +98,22 @@ export const MOORESVILLE_COMMUNITIES = [
 ] as const;
 
 export const CITY_MARKETS = {
+  chinaGrove: {
+    path: CHINA_GROVE_PATH,
+    place: "China Grove",
+    title: "Tree Service in China Grove, NC | Bukowski Tree Company",
+    description:
+      "Tree removal, trimming, stump grinding, storm cleanup, and emergency tree service in China Grove, Landis, Rockwell, and southern Rowan County.",
+    breadcrumbLabel: "China Grove Tree Service",
+    eyebrow: "China Grove, NC · Bukowski Tree Company",
+    h1: "Tree Service in China Grove, NC",
+    heroIntro:
+      "China Grove is our home base. Call for tree removal, trimming, storm cleanup, stump grinding, and 24/7 emergencies in town and in nearby Landis, Kannapolis, and Rockwell.",
+    workHeading: "Tree work for China Grove and southern Rowan County",
+    workIntro:
+      "China Grove properties range from in-town yards to larger rural lots. An in-town removal often means working around a house, fence, or driveway, while a rural lot may need several trees, brush, or a fence line cleared at once. Tell us what you see and where the tree is, and Bukowski Tree Company will review access, explain the options, and confirm pricing before any work is scheduled.",
+    communities: CHINA_GROVE_COMMUNITIES,
+  },
   charlotte: {
     path: CHARLOTTE_HUB_PATH,
     place: "Charlotte",

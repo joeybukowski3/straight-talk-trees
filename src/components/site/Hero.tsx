@@ -24,16 +24,16 @@ export function Hero() {
         <div className="grid items-start gap-7 sm:gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(17.5rem,22.5rem)] lg:gap-12 xl:grid-cols-[minmax(0,1fr)_minmax(18rem,24rem)] xl:gap-16">
           <div className="flex min-w-0 flex-col lg:pt-1">
             <p className="type-eyebrow text-[color:var(--amber-cta)]">
-              Bukowski Tree Company · Concord &amp; Kannapolis, NC
+              Bukowski Tree Company · China Grove &amp; Kannapolis, NC
             </p>
 
             <h1 className="type-h1 mt-3 max-w-[20ch] text-[color:var(--forest-foreground)] sm:mt-4">
-              Straightforward Tree Service in Concord, Kannapolis &amp; Charlotte
+              Straightforward Tree Service in China Grove, Kannapolis &amp; Charlotte
             </h1>
 
             <p className="type-body-lg mt-4 max-w-xl text-[color:var(--forest-foreground)]/90 sm:mt-5">
               Tree removal, storm cleanup, dangerous limb removal, trimming, and emergency tree
-              service throughout Concord, Kannapolis, Harrisburg, and the Charlotte area.
+              service throughout China Grove, Kannapolis, Concord, and greater Charlotte.
             </p>
 
             <p className="type-meta mt-3 max-w-xl text-[color:var(--forest-foreground)]/70 sm:mt-4">
